@@ -46,7 +46,7 @@ cd CCUN
 ### Testing with trained Model
 
 
-**Download the pre-trained CCUN model:**
+**Download the trained CCUN model:**
 
 [📥 Download trained Model on BSDS](https://pennstateoffice365-my.sharepoint.com/:f:/g/personal/sxm6547_psu_edu/Emwj3bV0GzNKsnQNr7AjfG0BhGgE5L-yTYFzMCgVjUavCg?e=S8RFdd)
 
