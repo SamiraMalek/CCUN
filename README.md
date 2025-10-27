@@ -1,6 +1,6 @@
 # CCUN: Cascade, Convergent, Unrolled Deep Neural Networks for Blind Image Deconvolution
 
-[![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.9+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.8+-red.svg)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -23,8 +23,8 @@ All operations are performed in the frequency domain for computational efficienc
 ### Prerequisites
 
 - Python 3.10
-- PyTorch 1.8 or higher
-- CUDA (optional, for GPU acceleration)
+- PyTorch 1.8 
+- CUDA 12.2
 
 ### Dependencies
 
