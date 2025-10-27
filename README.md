@@ -45,7 +45,6 @@ cd CCUN
 
 ### Testing with trained Model
 
-## Model Download
 
 **Download the pre-trained CCUN model:**
 
